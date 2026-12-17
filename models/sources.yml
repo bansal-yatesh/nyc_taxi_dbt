@@ -1,0 +1,6 @@
+sources:
+  - name: raw
+    description: NYC TLT Green Trips Records for 2025,loaded from data/raw from DuckDB.
+    tables:
+      -name: green_trips
+       description: one row per green taxi trip, as reported to the TLC.
